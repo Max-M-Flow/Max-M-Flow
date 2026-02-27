@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Cytometry In R
+
+Location: Baltimore, Maryland, USA
+
+My Favorite Fluorophore/Metal-Isotope: Brilliant Violett 785
+
+Previous Coding Experience: Extra Medium
+
+What I Hope to Get From This Course: A faster way to match FlowSOM clusters to their likely cell type & better understand fcs. data files!
